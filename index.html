@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 50%, #e0e7ff 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  .hero {
+    position: relative;
+    text-align: center;
+    padding: 60px 20px 40px;
+    overflow: hidden;
+  }
+  
+  /* Estilo para la foto principal */
+  .profile-pic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 8px solid white;
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.2);
+    object-fit: cover;
+    margin: 20px auto;
+    display: block;
+    animation: fadeDown 1.2s ease both;
+  }
+
+  .stars-bg { position: absolute; inset: 0; pointer-events: none; }
+  .star { position: absolute; border-radius: 50%; animation: twinkle 2s ease-in-out infinite alternate; }
+  
+  @keyframes twinkle {
+    from { opacity: 0.2; transform: scale(0.8); }
+    to   { opacity: 1;   transform: scale(1.2); }
+  }
+
+  .hero-name {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(56px, 12vw, 96px);
+    font-weight: 700;
+    background: linear-gradient(135deg, #60a5fa, #818cf8, #3b82f6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1.1;
+    animation: fadeDown 0.9s ease 0.1s both;
+  }
+
+  .months-display {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    background: white;
+    border-radius: 24px;
+    padding: 20px 40px;
+    margin: 32px auto;
+    box-shadow: 0 8px 40px rgba(59, 130, 246, 0.15);
+  }
+
+  /* Nueva sección de Galería */
+  .gallery-section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+  }
+  .gallery-item {
+    width: 100%;
+    height: 250px;
+    border-radius: 15px;
+    object-fit: cover;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+  }
+  .gallery-item:hover {
+    transform: scale(1.05) rotate(2deg);
+  }
+
+  /* Estilos anteriores mantenidos */
+  .milestones { padding: 0 20px 60px; max-width: 960px; margin: 0 auto; }
+  .section-title { font-family: 'Playfair Display', serif; font-size: 28px; color: #2563eb; text-align: center; margin-bottom: 28px; font-style: italic; }
+  .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .milestone-card { background: white; border-radius: 20px; padding: 24px 20px; text-align: center; box-shadow: 0 4px 20px rgba(0,0,0,0.04); }
+  .love-section { background: linear-gradient(135deg, #3b82f6, #6366f1); color: white; padding: 60px 30px; text-align: center; }
+  .footer-msg { text-align: center; padding: 40px 20px; font-family: 'Playfair Display', serif; font-size: 32px; color: #2563eb; font-style: italic; }
+  
+  @keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="stars-bg" id="stars"></div>
+  <div class="hero-name">Eithan</div>
+  <div class="hero-subtitle" style="color: #64748b; font-size: 20px;">Nuestro pequeño milagro</div>
+  
+  <img src="foto/5.jpeg" alt="Eithan" class="profile-pic">
+
+  <div class="months-display">
+    <div style="font-family: 'Playfair Display', serif; font-size: 72px; font-weight: 700; color: #3b82f6;">3</div>
+    <div style="text-align: left;">
+      <span style="display: block; color: #94a3b8; font-size: 14px; text-transform: uppercase;">hoy cumple</span>
+      <strong style="display: block; color: #1e40af; font-size: 26px;">Meses</strong>
+    </div>
+  </div>
+</div>
+
+<div class="gallery-section">
+  <div class="section-title">Momentos Especiales 📸</div>
+  <div class="gallery-grid">
+    <img src="foto/1.jpeg" class="gallery-item">
+    <img src="foto/2.jpeg" class="gallery-item">
+    <img src="foto/3.jpeg" class="gallery-item">
+    <img src="foto/4.jpeg" class="gallery-item">
+  </div>
+</div>
+
+<div class="milestones">
+  <div class="section-title">Sus primeros logros 🌟</div>
+  <div class="cards-grid">
+    <div class="milestone-card">
+      <div style="font-size: 40px; margin-bottom: 10px;">😊</div>
+      <div style="font-weight: bold; color: #1e3a8a;">Primera sonrisa</div>
+      <div style="font-size: 13px; color: #64748b;">Ese gesto que derrite todos los corazones</div>
+    </div>
+    <div class="milestone-card">
+      <div style="font-size: 40px; margin-bottom: 10px;">💪</div>
+      <div style="font-weight: bold; color: #1e3a8a;">Más fuerte</div>
+      <div style="font-size: 13px; color: #64748b;">Ya levanta su cabecita con mucha curiosidad</div>
+    </div>
+    <div class="milestone-card">
+      <div style="font-size: 40px; margin-bottom: 10px;">🗣️</div>
+      <div style="font-weight: bold; color: #1e3a8a;">Balbuceos</div>
+      <div style="font-size: 13px; color: #64748b;">Sus sonidos son la mejor música del hogar</div>
+    </div>
+  </div>
+</div>
+
+<div class="love-section">
+  <h2 style="font-family: 'Playfair Display'; margin-bottom: 15px; font-style: italic;">"Llegaste y cambiaste todo"</h2>
+  <p style="max-width: 600px; margin: 0 auto; line-height: 1.6;">
+    Hace 3 meses el mundo se llenó de más amor. Cada día contigo es un regalo que atesoramos para siempre.
+  </p>
+</div>
+
+<div class="footer-msg">
+  Te amamos infinito, Eithan <span style="color: #60a5fa;">💙</span>
+</div>
+
+<script>
+  // Estrellas de fondo
+  const starsContainer = document.getElementById('stars');
+  for (let i = 0; i < 30; i++) {
+    const star = document.createElement('div');
+    star.className = 'star';
+    const size = Math.random() * 5 + 2;
+    star.style.cssText = `
+      width:${size}px; height:${size}px;
+      left:${Math.random()*100}%; top:${Math.random()*100}%;
+      background: #60a5fa;
+      animation-delay:${Math.random()*3}s;
+      opacity:0.4;
+    `;
+    starsContainer.appendChild(star);
+  }
+</script>
+
+</body>
+</html>
